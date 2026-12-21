@@ -24,6 +24,7 @@ The [SQLx Ecosystem](https://github.com/launchbadge/sqlx/wiki/Ecosystem)
 
 * [sqlx](https://crates.io/crates/sqlx)
 * [sqlx-cli](https://crates.io/crates/sqlx-cli)
+* [sqlx-admin](https://crates.io/crates/sqlx-admin) Admin UI, CRUD forms and a transactional audit trail for SQLx (PostgreSQL).
 * [sea-orm](https://crates.io/crates/sea-orm) Object-Relational Mappings (ORM)
 * [sea-query](https://crates.io/crates/sea-query)
 * [r2d2](https://crates.io/crates/r2d2)  Connection Pools
